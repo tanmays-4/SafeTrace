@@ -1,0 +1,8 @@
+{
+  "name": "@safetrace/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "safetrace": "./src/main.ts" },
+  "dependencies": { "@safetrace/core": "0.1.0", "@safetrace/diagnose": "0.1.0" }
+}

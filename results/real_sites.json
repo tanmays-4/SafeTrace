@@ -1,0 +1,180 @@
+{
+  "recordedAt": "2026-12-29T04:53:47.929Z",
+  "attempted": 30,
+  "recorded": 21,
+  "totalEntries": 1851,
+  "totalBytes": 180436620,
+  "sites": [
+    {
+      "url": "https://www.wikipedia.org/",
+      "status": "recorded",
+      "entries": 6,
+      "bytes": 259503
+    },
+    {
+      "url": "https://www.bbc.com/",
+      "status": "recorded",
+      "entries": 212,
+      "bytes": 15819973
+    },
+    {
+      "url": "https://www.mozilla.org/",
+      "status": "recorded",
+      "entries": 55,
+      "bytes": 2024236
+    },
+    {
+      "url": "https://www.python.org/",
+      "status": "recorded",
+      "entries": 32,
+      "bytes": 1459476
+    },
+    {
+      "url": "https://github.com/",
+      "status": "recorded",
+      "entries": 110,
+      "bytes": 11967281
+    },
+    {
+      "url": "https://stackoverflow.com/",
+      "status": "skipped",
+      "reason": "HTTP 403 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.reddit.com/",
+      "status": "recorded",
+      "entries": 2,
+      "bytes": 198495
+    },
+    {
+      "url": "https://www.nytimes.com/",
+      "status": "skipped",
+      "reason": "HTTP 403 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.theguardian.com/",
+      "status": "recorded",
+      "entries": 113,
+      "bytes": 5321392
+    },
+    {
+      "url": "https://www.apple.com/",
+      "status": "recorded",
+      "entries": 55,
+      "bytes": 3981065
+    },
+    {
+      "url": "https://www.microsoft.com/",
+      "status": "recorded",
+      "entries": 232,
+      "bytes": 13985403
+    },
+    {
+      "url": "https://www.amazon.com/",
+      "status": "recorded",
+      "entries": 7,
+      "bytes": 1092585
+    },
+    {
+      "url": "https://www.ebay.com/",
+      "status": "skipped",
+      "reason": "HTTP 403 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.cnn.com/",
+      "status": "recorded",
+      "entries": 2,
+      "bytes": 8174
+    },
+    {
+      "url": "https://www.imdb.com/",
+      "status": "skipped",
+      "reason": "HTTP 403 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.nasa.gov/",
+      "status": "recorded",
+      "entries": 82,
+      "bytes": 22455224
+    },
+    {
+      "url": "https://www.who.int/",
+      "status": "recorded",
+      "entries": 117,
+      "bytes": 17514276
+    },
+    {
+      "url": "https://www.un.org/",
+      "status": "skipped",
+      "reason": "HTTP 403 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.w3.org/",
+      "status": "recorded",
+      "entries": 23,
+      "bytes": 1217474
+    },
+    {
+      "url": "https://developer.mozilla.org/",
+      "status": "recorded",
+      "entries": 76,
+      "bytes": 1628257
+    },
+    {
+      "url": "https://www.npmjs.com/",
+      "status": "skipped",
+      "reason": "HTTP 403 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.cloudflare.com/",
+      "status": "recorded",
+      "entries": 185,
+      "bytes": 17302099
+    },
+    {
+      "url": "https://www.spotify.com/",
+      "status": "recorded",
+      "entries": 144,
+      "bytes": 17735455
+    },
+    {
+      "url": "https://www.netflix.com/",
+      "status": "recorded",
+      "entries": 109,
+      "bytes": 15621319
+    },
+    {
+      "url": "https://www.linkedin.com/",
+      "status": "recorded",
+      "entries": 68,
+      "bytes": 6080066
+    },
+    {
+      "url": "https://www.adobe.com/",
+      "status": "skipped",
+      "reason": "HTTP 403 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.booking.com/",
+      "status": "recorded",
+      "entries": 132,
+      "bytes": 15767057
+    },
+    {
+      "url": "https://www.airbnb.com/",
+      "status": "recorded",
+      "entries": 89,
+      "bytes": 8997810
+    },
+    {
+      "url": "https://www.nature.com/",
+      "status": "skipped",
+      "reason": "HTTP 503 (site blocked the visit)"
+    },
+    {
+      "url": "https://www.reuters.com/",
+      "status": "skipped",
+      "reason": "HTTP 401 (site blocked the visit)"
+    }
+  ]
+}

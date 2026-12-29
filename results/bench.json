@@ -1,0 +1,413 @@
+{
+  "generatedAt": "2026-12-29T05:06:12.307Z",
+  "command": "./run_benchmark.sh",
+  "runtime": "node v26.15.1",
+  "seconds": 69,
+  "generated": {
+    "totalFiles": 240,
+    "seedBase": 1000,
+    "splitSeed": 20261229,
+    "heldout": {
+      "files": 123,
+      "planted": 707,
+      "caught": 650,
+      "caughtPct": 91.9,
+      "byType": {
+        "JWT": {
+          "planted": 68,
+          "caught": 68,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "API_KEY": {
+          "planted": 72,
+          "caught": 72,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "SESSION": {
+          "planted": 88,
+          "caught": 87,
+          "missed": 1,
+          "caughtPct": 98.9
+        },
+        "PASSWORD": {
+          "planted": 70,
+          "caught": 57,
+          "missed": 13,
+          "caughtPct": 81.4
+        },
+        "OAUTH": {
+          "planted": 74,
+          "caught": 67,
+          "missed": 7,
+          "caughtPct": 90.5
+        },
+        "TOKEN": {
+          "planted": 78,
+          "caught": 46,
+          "missed": 32,
+          "caughtPct": 59
+        },
+        "SECRET": {
+          "planted": 58,
+          "caught": 54,
+          "missed": 4,
+          "caughtPct": 93.1
+        },
+        "EMAIL": {
+          "planted": 72,
+          "caught": 72,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "PHONE": {
+          "planted": 62,
+          "caught": 62,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "CARD": {
+          "planted": 65,
+          "caught": 65,
+          "missed": 0,
+          "caughtPct": 100
+        }
+      },
+      "byEncoding": {
+        "url": {
+          "planted": 114,
+          "caught": 110
+        },
+        "raw": {
+          "planted": 480,
+          "caught": 429
+        },
+        "base64": {
+          "planted": 113,
+          "caught": 111
+        }
+      },
+      "falseAlarmsPerFile": 0,
+      "redactionsPerFile": 5.3,
+      "sameDiagnosisPct": 100,
+      "leakCheckBlockedFiles": 0,
+      "faults": {
+        "injected": 119,
+        "found": 118,
+        "recallPct": 99.2,
+        "byFault": {
+          "expired-token": {
+            "injected": 8,
+            "found": 8
+          },
+          "cors-failure": {
+            "injected": 11,
+            "found": 10
+          },
+          "redirect-loop": {
+            "injected": 9,
+            "found": 9
+          },
+          "rate-limited": {
+            "injected": 9,
+            "found": 9
+          },
+          "cookie-dropped": {
+            "injected": 18,
+            "found": 18
+          },
+          "mixed-content": {
+            "injected": 11,
+            "found": 11
+          },
+          "slow-server": {
+            "injected": 12,
+            "found": 12
+          },
+          "slow-network": {
+            "injected": 12,
+            "found": 12
+          },
+          "large-response": {
+            "injected": 10,
+            "found": 10
+          },
+          "missing-cache-headers": {
+            "injected": 8,
+            "found": 8
+          },
+          "server-error": {
+            "injected": 11,
+            "found": 11
+          }
+        },
+        "unexpectedFindingsPerFile": 0.05
+      }
+    },
+    "dev": {
+      "files": 117,
+      "planted": 685,
+      "caught": 632,
+      "caughtPct": 92.3,
+      "byType": {
+        "JWT": {
+          "planted": 72,
+          "caught": 72,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "API_KEY": {
+          "planted": 58,
+          "caught": 58,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "SESSION": {
+          "planted": 74,
+          "caught": 67,
+          "missed": 7,
+          "caughtPct": 90.5
+        },
+        "PASSWORD": {
+          "planted": 65,
+          "caught": 53,
+          "missed": 12,
+          "caughtPct": 81.5
+        },
+        "OAUTH": {
+          "planted": 74,
+          "caught": 68,
+          "missed": 6,
+          "caughtPct": 91.9
+        },
+        "TOKEN": {
+          "planted": 63,
+          "caught": 45,
+          "missed": 18,
+          "caughtPct": 71.4
+        },
+        "SECRET": {
+          "planted": 67,
+          "caught": 57,
+          "missed": 10,
+          "caughtPct": 85.1
+        },
+        "EMAIL": {
+          "planted": 64,
+          "caught": 64,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "PHONE": {
+          "planted": 79,
+          "caught": 79,
+          "missed": 0,
+          "caughtPct": 100
+        },
+        "CARD": {
+          "planted": 69,
+          "caught": 69,
+          "missed": 0,
+          "caughtPct": 100
+        }
+      },
+      "byEncoding": {
+        "raw": {
+          "planted": 462,
+          "caught": 414
+        },
+        "url": {
+          "planted": 124,
+          "caught": 122
+        },
+        "base64": {
+          "planted": 99,
+          "caught": 96
+        }
+      },
+      "falseAlarmsPerFile": 0,
+      "redactionsPerFile": 5.4,
+      "sameDiagnosisPct": 100,
+      "leakCheckBlockedFiles": 0,
+      "faults": {
+        "injected": 113,
+        "found": 113,
+        "recallPct": 100,
+        "byFault": {
+          "expired-token": {
+            "injected": 14,
+            "found": 14
+          },
+          "cors-failure": {
+            "injected": 12,
+            "found": 12
+          },
+          "redirect-loop": {
+            "injected": 9,
+            "found": 9
+          },
+          "rate-limited": {
+            "injected": 8,
+            "found": 8
+          },
+          "cookie-dropped": {
+            "injected": 6,
+            "found": 6
+          },
+          "mixed-content": {
+            "injected": 9,
+            "found": 9
+          },
+          "slow-server": {
+            "injected": 12,
+            "found": 12
+          },
+          "slow-network": {
+            "injected": 6,
+            "found": 6
+          },
+          "large-response": {
+            "injected": 20,
+            "found": 20
+          },
+          "missing-cache-headers": {
+            "injected": 8,
+            "found": 8
+          },
+          "server-error": {
+            "injected": 9,
+            "found": 9
+          }
+        },
+        "unexpectedFindingsPerFile": 0.01
+      }
+    }
+  },
+  "real": {
+    "sitesRecorded": 21,
+    "sitesAttempted": 30,
+    "files": 21,
+    "planted": 0,
+    "caught": 0,
+    "caughtPct": 0,
+    "byType": {},
+    "byEncoding": {},
+    "falseAlarmsPerFile": null,
+    "redactionsPerFile": 64.5,
+    "sameDiagnosisPct": 100,
+    "leakCheckBlockedFiles": 0
+  },
+  "realPlanted": {
+    "plantsPerFile": 10,
+    "files": 21,
+    "planted": 210,
+    "caught": 186,
+    "caughtPct": 88.6,
+    "byType": {
+      "JWT": {
+        "planted": 31,
+        "caught": 31,
+        "missed": 0,
+        "caughtPct": 100
+      },
+      "API_KEY": {
+        "planted": 14,
+        "caught": 14,
+        "missed": 0,
+        "caughtPct": 100
+      },
+      "SESSION": {
+        "planted": 27,
+        "caught": 24,
+        "missed": 3,
+        "caughtPct": 88.9
+      },
+      "PASSWORD": {
+        "planted": 26,
+        "caught": 18,
+        "missed": 8,
+        "caughtPct": 69.2
+      },
+      "OAUTH": {
+        "planted": 22,
+        "caught": 21,
+        "missed": 1,
+        "caughtPct": 95.5
+      },
+      "TOKEN": {
+        "planted": 18,
+        "caught": 11,
+        "missed": 7,
+        "caughtPct": 61.1
+      },
+      "SECRET": {
+        "planted": 20,
+        "caught": 15,
+        "missed": 5,
+        "caughtPct": 75
+      },
+      "EMAIL": {
+        "planted": 18,
+        "caught": 18,
+        "missed": 0,
+        "caughtPct": 100
+      },
+      "PHONE": {
+        "planted": 19,
+        "caught": 19,
+        "missed": 0,
+        "caughtPct": 100
+      },
+      "CARD": {
+        "planted": 15,
+        "caught": 15,
+        "missed": 0,
+        "caughtPct": 100
+      }
+    },
+    "byEncoding": {
+      "raw": {
+        "planted": 140,
+        "caught": 118
+      },
+      "base64": {
+        "planted": 44,
+        "caught": 43
+      },
+      "url": {
+        "planted": 26,
+        "caught": 25
+      }
+    },
+    "falseAlarmsPerFile": null,
+    "redactionsPerFile": 73.1,
+    "sameDiagnosisPct": 100,
+    "leakCheckBlockedFiles": 0
+  },
+  "perf": {
+    "bytes": 103015126,
+    "entries": 709,
+    "redactions": 18,
+    "leakCheckOk": true,
+    "outputBytes": 103015708,
+    "ms": {
+      "read": 187,
+      "parse": 231,
+      "sanitizeAndLeakCheck": 6401,
+      "diagnoseTwice": 18,
+      "serialize": 473,
+      "total": 7309
+    },
+    "peakRssMB": 550,
+    "plantedSecrets": 18,
+    "where": "Node.js CLI pipeline (parse + clean + leak check + diagnose twice + serialize)"
+  },
+  "cv": {
+    "stSecrets": 917,
+    "stCaught": 91.2,
+    "stSites": 21,
+    "stSame": 100,
+    "sameDiagnosisFiles": 165
+  }
+}
