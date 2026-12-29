@@ -130,10 +130,6 @@ How to read it:
 | `tests/e2e` | Playwright tests against the production build |
 | `results/` | `bench.json` (all numbers) and `real_sites.json` (sites and totals) |
 
-## How this was built
-
-SafeTrace was built with [Claude Code](https://claude.com/claude-code) from a detailed written brief.
-
 ## License
 
 MIT, see [LICENSE](LICENSE).
