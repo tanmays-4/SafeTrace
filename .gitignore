@@ -16,3 +16,8 @@ playwright-report/
 .env.*
 coverage/
 .verify-logs/
+# personal notes, kept on disk only
+CV_NUMBERS.md
+MY_PART.md
+LEARN.md
+PROGRESS.md

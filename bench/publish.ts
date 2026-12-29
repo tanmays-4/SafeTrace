@@ -1,4 +1,4 @@
-// Copies the numbers from results/bench.json into the README table and CV_NUMBERS.md,
+// Copies the numbers from results/bench.json into the README table and a local CV_NUMBERS.md (gitignored),
 // so no number is ever typed by hand.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
@@ -85,7 +85,7 @@ which \`./run_benchmark.sh\` writes. Re-run that command to reproduce them (run 
 |---|---|---|
 | \`\\stSecrets\` | ${cv.stSecrets} | \`cv.stSecrets\` = \`generated.heldout.planted\` (${h.planted}) + \`realPlanted.planted\` (${measured(p) ? p.planted : 0}) |
 | \`\\stCaught\` | ${cv.stCaught.toFixed(1)} | \`cv.stCaught\` = caught (${h.caught} + ${measured(p) ? p.caught : 0}) / ${cv.stSecrets}; "caught" means the value appears nowhere in the cleaned file, raw, URL-encoded or base64 |
-| \`\\stSites\` | ${notMeasured(cv.stSites)} | \`real.sitesRecorded\`, from \`results/real_sites.json\` written by \`node bench/record.ts\`${cv.stSites === null ? ' — NOT MEASURED because no real files were recorded (needs internet; see MY_PART.md)' : ''} |
+| \`\\stSites\` | ${notMeasured(cv.stSites)} | \`real.sitesRecorded\`, from \`results/real_sites.json\` written by \`node bench/record.ts\`${cv.stSites === null ? ' — NOT MEASURED because no real files were recorded (recording needs internet)' : ''} |
 | \`\\stSame\` | ${cv.stSame.toFixed(1)} | \`cv.stSame\` over ${cv.sameDiagnosisFiles} files (held-out generated + real + real-with-planted): same rules firing on the same requests before and after cleaning |
 
 Command: \`./run_benchmark.sh\` · Results file: \`results/bench.json\`

@@ -132,7 +132,7 @@ How to read it:
 
 ## How this was built
 
-SafeTrace was built with [Claude Code](https://claude.com/claude-code) from the brief in this folder, working alone end to end: code, tests, benchmark, recordings and documents. Decisions taken without a human are listed in [DECISIONS.md](DECISIONS.md) and the build log is in [PROGRESS.md](PROGRESS.md). Every number above comes from `results/bench.json`, written by `./run_benchmark.sh`.
+SafeTrace was built with [Claude Code](https://claude.com/claude-code) from a detailed written brief.
 
 ## License
 

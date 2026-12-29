@@ -73,8 +73,8 @@ check "smoke: run.sh serves the app with CSP" smoke_web
 # --- required files ---
 files_exist() {
   local missing=0
-  for f in verify.sh run.sh run_benchmark.sh README.md docs/screenshot.png LEARN.md CV_NUMBERS.md MY_PART.md LICENSE \
-           .gitignore DECISIONS.md PROGRESS.md results/bench.json results/real_sites.json bench/sites.txt; do
+  for f in verify.sh run.sh run_benchmark.sh README.md docs/screenshot.png LICENSE \
+           .gitignore DECISIONS.md results/bench.json results/real_sites.json bench/sites.txt; do
     [ -s "$f" ] || { echo "missing or empty: $f"; missing=1; }
   done
   [ -x verify.sh ] && [ -x run.sh ] && [ -x run_benchmark.sh ] || { echo "scripts not executable"; missing=1; }
@@ -87,10 +87,9 @@ check "required files exist" files_exist
 no_placeholders() {
   local bad=0
   if grep -nE "TODO|TBD|FIXME|PLACEHOLDER|XXX|lorem ipsum|\{\.\.\.\}|to fill this section" \
-       README.md LEARN.md CV_NUMBERS.md MY_PART.md DECISIONS.md; then bad=1; fi
+       README.md DECISIONS.md; then bad=1; fi
   if grep -rnE "TODO|TBD|FIXME|XXX" packages/*/src apps/*/src bench scripts tests --include='*.ts' --include='*.tsx' --include='*.sh'; then bad=1; fi
   grep -q "^| Files |" README.md || { echo "README results table missing"; bad=1; }
-  grep -q '\\newcommand{\\stCaught}{[0-9]' CV_NUMBERS.md || { echo "CV numbers not filled"; bad=1; }
   return $bad
 }
 check "no placeholder text left" no_placeholders

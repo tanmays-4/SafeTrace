@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs the whole benchmark and publishes the numbers into README.md and CV_NUMBERS.md.
+# Runs the whole benchmark and publishes the numbers into README.md (and a local, gitignored CV_NUMBERS.md).
 #   ./run_benchmark.sh            record real sites if not yet recorded, then benchmark
 #   ./run_benchmark.sh --no-record  skip recording (offline)
 set -euo pipefail
